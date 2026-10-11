@@ -1,5 +1,3 @@
-# Settings
-
 Settings is split into Actions, App Behavior, and Processing.
 
 ## Actions
