@@ -1,5 +1,3 @@
-# Task Queue
-
 The Task Queue tab shows current and historical processing jobs.
 
 ## Task Types
