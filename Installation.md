@@ -1,5 +1,3 @@
-# Installation
-
 SceneWhisper can run from the Unraid template or from Docker Compose.
 
 ## Unraid Community Applications
