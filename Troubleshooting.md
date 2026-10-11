@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Web UI Does Not Load
 
 Check that the frontend container is running and that port `5175` is available.
