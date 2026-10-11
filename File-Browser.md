@@ -1,5 +1,3 @@
-# File Browser
-
 The All Files tab is the main view for scanned media. It shows indexed videos, processing state, metadata, and file actions.
 
 ## Layouts
