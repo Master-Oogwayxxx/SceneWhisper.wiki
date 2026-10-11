@@ -1,5 +1,3 @@
-# SceneWhisper Wiki
-
 SceneWhisper is a self-hosted video processing suite for local media libraries. It provides a browser UI for scanning video folders, managing processing jobs, detecting scenes, splitting videos, generating subtitles, repairing frame pacing, tracking deleted files, and working with R18/scraped metadata.
 
 ## Start Here
