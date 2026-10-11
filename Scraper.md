@@ -1,5 +1,3 @@
-# Scraper
-
 The Scraper tab manages website sources that SceneWhisper can crawl for video entries.
 
 ## Sources
