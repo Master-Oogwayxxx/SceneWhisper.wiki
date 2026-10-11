@@ -1,5 +1,3 @@
-# Directory Monitors
-
 Directory Monitors automate recurring work for selected folders.
 
 ## What Monitors Do
