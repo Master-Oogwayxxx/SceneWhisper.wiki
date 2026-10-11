@@ -1,5 +1,3 @@
-# First Run Setup
-
 Use this checklist after installing SceneWhisper.
 
 ## 1. Confirm Volumes
