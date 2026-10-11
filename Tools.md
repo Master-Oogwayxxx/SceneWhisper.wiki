@@ -1,5 +1,3 @@
-# Tools
-
 The Tools tab contains one-off utilities for library maintenance and review.
 
 ## Frame Pacing Analyzer
