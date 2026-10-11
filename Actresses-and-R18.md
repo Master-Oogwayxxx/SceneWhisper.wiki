@@ -1,5 +1,3 @@
-# Actresses and R18
-
 The Actresses tab is built around imported R18 actress and work metadata.
 
 ## Actress List
